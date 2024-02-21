@@ -3,7 +3,7 @@ This wiki documents the different modules and component of the Accelerator Labs 
 # Site map
 ## Pads
 * create a pad
-* * blank
+  * blank
 		> optional metadata
 	> templated
 > import pads
