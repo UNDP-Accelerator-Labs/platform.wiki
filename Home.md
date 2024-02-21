@@ -8,8 +8,8 @@ The main instances are:
 * [An *R&D Practice* platform](https://practice.sdg-innovation-commons.org/en/home)
 
 These main instances are supported by secondary instances:
-* [A *Contributor* archive](https://consent.sdg-innovation-commons.org/)(used for logging into all platforms and for managing contributors)
-* [A *Consent* archive](https://consent.sdg-innovation-commons.org/)(primarily used in connection to the Solutions platform)
+* [A *Contributor* archive](https://consent.sdg-innovation-commons.org/), used for logging into all platforms and for managing contributors
+* [A *Consent* archive](https://consent.sdg-innovation-commons.org/), used primarily to document informed consent to share information on the [Solutions platform](https://solutions.sdg-innovation-commons.org/)
 
 
 # Site map
