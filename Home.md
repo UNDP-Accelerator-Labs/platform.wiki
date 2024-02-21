@@ -1,5 +1,17 @@
 This wiki documents the different modules and component of the Accelerator Labs Network Documentation Platform (the _platform_ hereafter).
 
+The platform has multiple instances in the SDG Innovation Commons Exchange Suite.
+The main instances are:
+* [A *Learning Plans* platform](https://learningplans.sdg-innovation-commons.org/)
+* [A *Solutions* platform](https://solutions.sdg-innovation-commons.org/)
+* [An *Experiments* platform](https://experiments.sdg-innovation-commons.org/)
+* [An *R&D Practice* platform](https://practice.sdg-innovation-commons.org/en/home)
+
+These main instances are supported by secondary instances:
+* [A *Contributor* archive](https://consent.sdg-innovation-commons.org/)(used for logging into all platforms and for managing contributors)
+* [A *Consent* archive](https://consent.sdg-innovation-commons.org/)(primarily used in connection to the Solutions platform)
+
+
 # Site map
 ## Pads
 * [create a new pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#create-a-pad)
