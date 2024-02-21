@@ -14,15 +14,13 @@ These main instances are supported by secondary instances:
 
 # Site map
 ## Pads
+Learn how to create pads, import pads, browse pads, publish pads, view pads, and delete pads.
+
 * [create a new pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#create-a-pad)
   * [blank pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#create-a-blank-pad)
     * optional metadata
   * [templated pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#create-a-templated-pad)
 * [import pads](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#import-pads)
-* [view a pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#view-a-pad)
-  * [single pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#view-a-single-pad)
-    * optional engagement options
-  * [connected pads](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#view-connected-pads)
 * [browse pads](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#browse-pads)
   * public
     * filter options
@@ -33,6 +31,10 @@ These main instances are supported by secondary instances:
 * publish pads
   * preprints/ reviewed
   * internal/ external
+* [view a pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#view-a-pad)
+  * [single pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#view-a-single-pad)
+    * optional engagement options
+  * [connected pads](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#view-connected-pads)
 * delete pads
 
 ## Templates
