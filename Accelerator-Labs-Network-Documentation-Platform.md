@@ -2,13 +2,13 @@ This wiki documents the different modules and component of the Accelerator Labs 
 
 # Site map
 ## Pads
-* [create a new pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Create-a-pad)
-  * [blank pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Create-a-pad#create-a-new-blank-pad)
+* [create a new pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#create-a-pad)
+  * [blank pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#create-a-blank-pad)
     * optional metadata
-  * templated
-* import pads
-* view a pad
-  * single pad
+  * [templated pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#create-a-templated-pad)
+* [import pads](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#import-pads)
+* [view a pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#view-a-pad)
+  * [single pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#view-a-single-pad)
     * optional engagement options
   * follow up (or forwarded) pad
 * browse pads
