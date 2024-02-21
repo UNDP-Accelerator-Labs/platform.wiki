@@ -1,1 +1,0 @@
-Pads > Create a pad > New blank pad
