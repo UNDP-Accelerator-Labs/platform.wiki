@@ -10,8 +10,8 @@ This wiki documents the different modules and component of the Accelerator Labs 
 * [view a pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#view-a-pad)
   * [single pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#view-a-single-pad)
     * optional engagement options
-  * follow up (or forwarded) pad
-* browse pads
+  * [connected pads](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#view-connected-pads)
+* [browse pads](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#browse-pads)
   * public
     * filter options
     * download options
