@@ -4,24 +4,24 @@ This wiki documents the different modules and component of the Accelerator Labs 
 ## Pads
 * create a pad
   * blank
-		> optional metadata
-	> templated
-> import pads
-> view a pad
-	> single pad
-		> optional engagement options
-	> follow up (or forwarded) pad
-> browse pads
-	> public
-		> filter options
-		> download options
-		> connected pads
-	> logged in
-		> tabs
-> publish pads
-	> preprints/ reviewed
-	> internal/ external
-> delete pads
+    * optional metadata
+  * templated
+* import pads
+* view a pad
+  * single pad
+    * optional engagement options
+  * follow up (or forwarded) pad
+* browse pads
+  * public
+    * filter options
+    * download options
+    * connected pads
+  * logged in
+    * tabs
+* publish pads
+  * preprints/ reviewed
+  * internal/ external
+* delete pads
 
 2- Templates
 > create a template
