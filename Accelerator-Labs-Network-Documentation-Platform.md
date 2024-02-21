@@ -2,8 +2,8 @@ This wiki documents the different modules and component of the Accelerator Labs 
 
 # Site map
 ## Pads
-* create a new pad
-  * [blank pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Create-a-new-blank-pad)
+* [create a new pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Create-a-pad)
+  * [blank pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Create-a-pad#create-a-new-blank-pad)
     * optional metadata
   * templated
 * import pads
