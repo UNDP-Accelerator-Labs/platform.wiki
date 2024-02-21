@@ -1,11 +1,9 @@
-#Accelerator Labs Network Documentation Platform
-
 This wiki documents the different modules and component of the Accelerator Labs Network Documentation Platform (the _platform_ hereafter).
 
-## Site map
-### Pads
+# Site map
+## Pads
 * create a pad
-** blank
+* > blank
 		> optional metadata
 	> templated
 > import pads
