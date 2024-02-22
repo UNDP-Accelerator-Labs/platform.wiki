@@ -1,4 +1,7 @@
 # Create a pad
+
+[[/images/pads/new_pads.png|Image showing the different steps to create a new pad]]
+
 ## Create a blank pad
 
 ## Create a templated pad
