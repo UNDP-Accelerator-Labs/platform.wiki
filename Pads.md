@@ -55,9 +55,9 @@ The Pads module should generally be activated on every instance of the platform.
 ### The toolbar
 
 ### Saving a blank pad
-Saving should occur automatically when you click outside of an media input or metadata field (when the Browser's focus on that input or field is lost). 
+Saving should occur automatically when you click outside of any media input or metadata field (when the Browser's focus on that input or field is lost). It should also occur automatically when you select checklist or radiolist items.
 
-On large displays (desktop and laptop), make sure to check the "New" button in the left sidebar. This should first change color and read "Save changes" while you are editing content. Then it should change color again and read "Changes saved" when you click outside the input or field you are editing. Finally, it should revert back to the "New" button. If this does not happen, and the button still reads "Save changes" after you have clicked outside of the input or field you are editting, **click the button to manually save you edits.**
+On large displays (desktop and laptop), make sure to check the "New" button in the left sidebar. This should first change color and read "Save changes" while you are editing content. Then it should change color again and read "Changes saved" when you click outside the input or field you are editing. Finally, it should revert back to the "New" button. If this does not happen, and the button still reads "Save changes" after you have clicked outside of the input or field you are editting, **click the button to manually save your edits.** It should then revert back to the "New" button. If this still fails, please report an [issue](https://github.com/UNDP-Accelerator-Labs/platform/issues/new?assignees=&labels=bug%2Cissue&projects=&template=issue_template.yml&title=%5BIssue%5D%3A+).
 
 On small displays and in adjacent views, there is currently no similar feedback mechanism. This is a needed improvement that we are working on.
 
