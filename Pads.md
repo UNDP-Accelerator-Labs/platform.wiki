@@ -3,7 +3,7 @@
 [[/images/pads/create.png|Image showing the different steps to create a new pad]]
 
 ## Create a blank pad (1)
-*Blank* pads are pads that do not follow a pre-defined [template](./Templates.md). They allow you to create singular, personalized layouts. You can add any type of media and metadata that you want, in the order that you prefer. 
+*Blank* pads are pads that do not follow a pre-defined [template](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Templates). They allow you to create singular, personalized layouts. You can add any type of media and metadata that you want, in the order that you prefer. 
 
 **The only requirement for publication is that you fill out all metadata fields marked with a red star.**
 
