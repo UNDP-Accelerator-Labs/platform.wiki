@@ -1,12 +1,14 @@
-# Create a pad
+# Contribute pads
 
-[[/images/pads/new_pads.png|Image showing the different steps to create a new pad]]
+[[/images/pads/create.png|Image showing the different steps to create a new pad]]
 
 ## Create a blank pad
 
 ## Create a templated pad
 *This assumes you have already created a template, or that someone else has created and published a template.
 Visit the Templates page for more information.*
+
+## Contribute to a campaign
 
 # Import pads
 
