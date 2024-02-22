@@ -7,8 +7,8 @@ Since 2020, the [UNDP Accelerator Labs Network](https://www.undp.org/accelerator
 * an [R&D practice](https://practice.sdg-innovation-commons.org/en/home) platform, where Accelerator Labs document the different tools, principles, theory, and tactics underlining their work.
 
 These are supported by two secondary instances:
-* [A *Contributor* archive](https://consent.sdg-innovation-commons.org/), used for logging into all platforms and for managing contributors
-* [A *Consent* archive](https://consent.sdg-innovation-commons.org/), used primarily to document informed consent to share information on the [Solutions platform](https://solutions.sdg-innovation-commons.org/)
+* a [contributor] management system (https://consent.sdg-innovation-commons.org/), used for logging into all platforms and for managing contributors
+* a [consent] archive(https://consent.sdg-innovation-commons.org/), used primarily to document informed consent to share information on the [Solutions platform](https://solutions.sdg-innovation-commons.org/)
 
 The platform has a very modular structure, which enables multi-media documentation on blank sheets (referred to as *pads*), templated documentation, importing content from excel sheets (for documentation that initially happens outside the platform), archiving files, running documentation campaigns with internal and external contributors, creating collections of documents, creating micro-sites based on collections, exporting data to a variety of formats, as well as API calls for external connections. These features are made available to contributors, either for viewing or for writing, following a modular governance system, based on four levels of user rights. Each instance integrates various documentation modules and implements its own governance structure. 
 

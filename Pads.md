@@ -1,4 +1,10 @@
-# Contributing pads
+Pads are the primary way information is input, recorded, and presented on the platform. They are used for documenting resources or knowledge in a semi-structured way. In the back-end, the main content of pads is stored in an unstructured ```json``` format.
+
+The Pads module should generally be activated on every instance of the platform. The only instance in which it is not in the SDG Innovation Commons Exchange Suite is the [contributor](https://consent.sdg-innovation-commons.org/) management system. However, viewing and writing rights for the Pads module can be configured differently on each instance in the ```config``` file. In addition, the Pads module interacts with other modules, like the [Templates](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Templates) module and the [Campaigns](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Campaigns) module, which may or may not be activated on a given instance. This means that as a user, you will see different options for creating pads, depending on the configuration of the instance, and on your user rights.
+
+Check the [Config](https://github.com/UNDP-Accelerator-Labs/platform/tree/master/config/edit) README for more information on how the Pads module can be configured.
+
+# Creating pads
 
 [[/images/pads/create.png|Image showing the different steps to create a new pad]]
 
@@ -14,7 +20,7 @@
 ## Create a pad based on a template (2)
 > Summary navigation: [Left sidebar] <u>New > Pad > Use a template > {Template name}</u>
 
-<u>What:</u> *Templated* pads are pads that follow a pre-defined [template](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Templates). This assumes either you have already created a template, or someone else has created and published a template on the instance you are using.
+<u>What:</u> *Templated* pads are pads that follow a pre-defined [template](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Templates). This assumes that 1) the template module is activated on the instance you are using; 2) you have at least viewing rights for the template module; 3) if you have writing rights for the template module, you have already created a template, or 4) someone else has created and published a template on the instance. Check the [Templates](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Templates) page for more information on the module.
 
 <u>Why:</u>
 
@@ -24,6 +30,7 @@
 > Summary navigation: [Left sidebar] <u>New > Pad > Contribute to a campaign > {Campaign name}</u>
 
 <u>What:</u>
+Visit the [Campaigns](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Campaigns) for more information on the module.
 
 <u>Why:</u>
 
@@ -40,6 +47,24 @@
 
 
 # Editing pads
+
+## Edit a blank pad
+### Input media and metadata
+
+### Saving
+
+
+## Edit a templated pad
+### Filling out the template
+
+### Saving
+
+## Edit a pad for a campaign
+
+## Configure pads for import
+
+### Uploading and saving
+**There is no intermediary saving mechanism here. You will not be able to save your work on mapping columns to media types and metadata fields in order to come back to it later. You must complete the mapping and upload the data for it to be saved.**
 
 # Viewing pads
 ## View a single pad
