@@ -1,6 +1,6 @@
 *Pads* are the primary way information is input, recorded, and presented on the platform. They are used for documenting resources or knowledge in a semi-structured way. In the back-end, the main content of pads is stored in an unstructured ```json``` format.
 
-The Pads module should generally be activated on every instance of the platform. The only instance in which it is not in the SDG Innovation Commons Exchange Suite is the [contributor](https://consent.sdg-innovation-commons.org/) management system. However, viewing and writing rights for the Pads module can be configured differently on each instance. The Pads module also interacts with other modules, like the [Templates](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Templates) module and the [Campaigns](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Campaigns) module, which may or may not be activated on a given instance. This means that as a user, you will likely see different options for creating pads that depend on the configuration of the instance, and on your user rights.
+The Pads module should generally be activated on every instance of the platform. The only instance in which it is not in the SDG Innovation Commons Exchange Suite is the [contributor](https://consent.sdg-innovation-commons.org/) management system. However, viewing and writing rights for the Pads module can be configured differently on each instance. The Pads module also interacts with other modules, like the [templates](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Templates) module and the [campaigns](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Campaigns) module, which may or may not be activated on a given instance. This means that as a user, you will likely see different options for creating pads that depend on the configuration of the instance, and on your user rights.
 
 > Check the [Config](https://github.com/UNDP-Accelerator-Labs/platform/tree/master/config/edit) README for more information on how the Pads module can be configured.
 
@@ -11,7 +11,7 @@ The Pads module should generally be activated on every instance of the platform.
 ## Create a blank pad (1)
 > Summary navigation: [Left sidebar] <u>New > Pad > Blank pad</u>
 
-<u>What:</u> *Blank* pads are pads that do not follow a pre-defined [template](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Templates). **The only requirement for publication is that you fill out all metadata fields marked with a red star.** Note this is platform dependent, as metadata fields are determined in the ```metafields``` variable in the application's ```config``` file (see for example [ap.js](https://github.com/UNDP-Accelerator-Labs/platform/blob/master/config/edit/ap.js) for the UNDP Accelerator Labs Learning Plans instance).
+<u>What:</u> *Blank* pads are pads that do not follow a pre-defined [template](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Templates). **The only requirement for publication is that you fill out all metadata fields marked with a red star.** Note this is instance dependent, as metadata fields are determined in the ```metafields``` variable in the application's ```config``` file (see for example [ap.js](https://github.com/UNDP-Accelerator-Labs/platform/blob/master/config/edit/ap.js) for the UNDP Accelerator Labs Learning Plans instance). Further, this assumes that you have writing rights for blank pads on the instance you are using.
 
 <u>Why:</u> Blank pads allow you to create singular, personalized document layouts. You can add any type of media and metadata that you want, in the order that you prefer. This is useful when you do not have many documents to contribute, or if each document requires a different formatting.
 
@@ -20,29 +20,29 @@ The Pads module should generally be activated on every instance of the platform.
 ## Create a pad based on a template (2)
 > Summary navigation: [Left sidebar] <u>New > Pad > Use a template > {Template name}</u>
 
-<u>What:</u> *Templated* pads are pads that follow a pre-defined [template](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Templates). This assumes that 1) the template module is activated on the instance you are using; 2) you have at least viewing rights for the template module; 3) if you have writing rights for the template module, you have already created a template, or 4) someone else has created and published a template on the instance. 
+<u>What:</u> *Templated* pads are pads that follow a pre-defined [template](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Templates). This assumes that 1) the templates module is activated on the instance you are using; 2) you have at least viewing rights for the template module; 3) if you have writing rights for the template module, you have already created a template, or 4) someone else has created and published a template on the instance. 
 
 > Check the [Templates](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Templates) page for more information on the module.
 
-<u>Why:</u>
+<u>Why:</u> Templated pads allow you to create multiple documents using the same information structure and layout. This facilitates analysis down the road.
 
 <u>How:</u> To create a templated pad, either hover over or click on the "New" button in the left sidebar. This will open a drop-down menu, where you will see a "Pad" option. Either hover over or click on the option. This will open a second drop-down menu, where you will see a "Use a template" option. Either hover over or click on that option. Finally, you will see a third drop down with a list of templates you can use as the basis for your pad. Click on the name of the template you want to use. Note that if there are more than two templates available, you will see a "Filter" input field at the top of the drop-down menu. Use this to quickly find the template you are loking for.
 
 ## Contribute to a campaign (3)
 > Summary navigation: [Left sidebar] <u>New > Pad > Contribute to a campaign > {Campaign name}</u>
 
-<u>What:</u>
+<u>What:</u> Contributing to a *campaign* is the same as contributing a templated pad, only the template is pre-defined for the campaign. Campaigns may also accept only a limited number of contributions from a single user, unlike templated pads. Contributing to a campaign assumes that 1) the campaign module is activated on the instance you are using; 2) you have at least viewing rights for the campaign module, or the campaign is public; and 3) you have been invited to contribute to the campaign, or the campaign is public. 
 
 > Check the [Campaigns](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Campaigns) page for more information on the module.
 
-<u>Why:</u>
+<u>Why:</u> contributing to a campaign ensures that your documentation is structured in the same way as that of other contributors. This facilitates analysis down the road. Campaigns also often have a specific focus, for example a thematic focus.
 
 <u>How:</u> To create a templated pad, either hover over or click on the "New" button in the left sidebar. This will open a drop-down menu, where you will see a "Pad" option. Either hover over or click on the option. This will open a second drop-down menu, where you will see a "Contribute to a campaign" option. Either hover over or click on that option. Finally, you will see a third drop down with a list of ongoing campaigns you can contribute pads to. Click on the name of the campaign you want to use. Note that if you are invited to participate in more than two ongoing campaigns, you will see a "Filter" input field at the top of the drop-down menu. Use this to quickly find the campaing you you want to contribute to.
 
 ## Import pads (4)
 > Summary navigation: [Left sidebar] <u>New > Pad > Import pads</u>
 
-<u>What:</u> The *import module* helps create multiple pads in one batch. It takes an Excel (.xslx) file as input, and creates both a template (using the structure of the .xlsx table) and pads for each entry (row in the .xlsx table).
+<u>What:</u> The *import module* helps create multiple pads in one batch. It takes an Excel (.xslx) file as input, and creates both a template (using the structure of the .xlsx table) and pads for each entry (row in the .xlsx table). This assumes that 1) you have data stored in a tabular format that can be converted to a .xlsx file; 2) the templates module is activated on the instance you are using; 3) you have writing rights for the template module; and 4) you have writing rights for blank pads on the instance you are using.
 
 <u>Why:</u> The import module enables you to integrate data that you collect outside the platform. For example, you may be collecting data through an online form which is stored in tabular format. You may also simply be using Excel or OpenOffice to manage your data on a regular basis.
 
@@ -52,15 +52,20 @@ The Pads module should generally be activated on every instance of the platform.
 # Editing pads
 
 ## Edit a blank pad
-### Input media and metadata
+### The toolbar
 
-### Saving
+### Saving a blank pad
+Saving should occur automatically when you click outside of an media input or metadata field (when the Browser's focus on that input or field is lost). 
 
+On large displays (desktop and laptop), make sure to check the "New" button in the left sidebar. This should first change color and read "Save changes" while you are editing content. Then it should change color again and read "Changes saved" when you click outside the input or field you are editing. Finally, it should revert back to the "New" button. If this does not happen, and the button still reads "Save changes" after you have clicked outside of the input or field you are editting, **click the button to manually save you edits.**
+
+On small displays and in adjacent views, there is currently no similar feedback mechanism. This is a needed improvement that we are working on.
 
 ## Edit a templated pad
-### Filling out the template
+### The toolbar
 
-### Saving
+### Saving a templated pad
+See [saving a blank pad](https://github.com/UNDP-Accelerator-Labs/platform/wiki/Pads#saving-a-blank-pad).
 
 ## Edit a pad for a campaign
 
